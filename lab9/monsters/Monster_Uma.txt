@@ -1,0 +1,9 @@
+---------------------------
+Uma the Monster
+---------------------------
+TYPE: Dry
+COLOR: Jungle Green
+NO. OF EYES: 6
+NO. OF ARMS: 4
+NO. OF LEGS: 3
+---------------------------

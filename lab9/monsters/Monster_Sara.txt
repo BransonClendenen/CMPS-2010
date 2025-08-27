@@ -1,0 +1,9 @@
+---------------------------
+Sara the Monster
+---------------------------
+TYPE: Thick
+COLOR: Purple Mountains Majesty
+NO. OF EYES: 4
+NO. OF ARMS: 2
+NO. OF LEGS: 8
+---------------------------

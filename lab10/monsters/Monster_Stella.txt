@@ -1,0 +1,9 @@
+---------------------------
+Stella the Monster
+---------------------------
+TYPE: Thin
+COLOR: White
+NO. OF EYES: 0
+NO. OF ARMS: 2
+NO. OF LEGS: 1
+---------------------------

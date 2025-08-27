@@ -1,0 +1,9 @@
+---------------------------
+Sean the Monster
+---------------------------
+TYPE: Sticky
+COLOR: Peach
+NO. OF EYES: 9
+NO. OF ARMS: 1
+NO. OF LEGS: 0
+---------------------------

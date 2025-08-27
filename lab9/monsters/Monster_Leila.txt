@@ -1,0 +1,9 @@
+---------------------------
+Leila the Monster
+---------------------------
+TYPE: Nasty
+COLOR: Mountain Meadow
+NO. OF EYES: 5
+NO. OF ARMS: 2
+NO. OF LEGS: 6
+---------------------------

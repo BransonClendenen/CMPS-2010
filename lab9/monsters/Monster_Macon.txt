@@ -1,0 +1,9 @@
+---------------------------
+Macon the Monster
+---------------------------
+TYPE: Smooth
+COLOR: Atomic Tangerine
+NO. OF EYES: 7
+NO. OF ARMS: 0
+NO. OF LEGS: 8
+---------------------------
